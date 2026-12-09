@@ -30,3 +30,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Variáveis de ambiente (nunca subir chaves)
+.env
+.env.*
+!.env.example
+
+# Saída de build da Vercel
+.vercel
